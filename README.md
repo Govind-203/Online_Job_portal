@@ -281,10 +281,9 @@ Configured **GitHub Actions** to automatically run workflows on every push and p
 
 ##  Author
 
-**Sandun Munasinghe**
-📧 [e20259@eng.pdn.ac.lk](mailto:e20259@eng.pdn.ac.lk)
-📧 [msandunlakshan2001@gmail.com](mailto:msandunlakshan2001@gmail.com)
-🔗 [GitHub Profile](https://github.com/SandunMunasinghe20)
+**Vislavath Govind**
+📧 [vislavathgovind03@gmail.com](mailto:msandunlakshan2001@gmail.com)
+🔗 [GitHub Profile](https://github.com/Govind-203/Online_Job_portal)
 
 
 
