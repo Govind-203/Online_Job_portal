@@ -282,7 +282,7 @@ Configured **GitHub Actions** to automatically run workflows on every push and p
 ##  Author
 
 **Vislavath Govind**
-📧 [vislavathgovind03@gmail.com](mailto:msandunlakshan2001@gmail.com)
+📧 [vislavathgovind03@gmail.com](mailto:vislavathgovind03@gmail.com)
 🔗 [GitHub Profile](https://github.com/Govind-203/Online_Job_portal)
 
 
